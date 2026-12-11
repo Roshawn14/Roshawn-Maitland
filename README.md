@@ -1,6 +1,7 @@
 # Roshawn-Maitland
 
 Hi, I'm a Software Developer 👋
+
 Recent **Computer Programming Graduate** | Aspiring Software Developer
 
 I'm a recent Computer Programming graduate with hands-on experience developing web applications using Java, Spring Boot, React, and MySQL.
